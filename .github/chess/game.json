@@ -1,13 +1,20 @@
 {
-  "moves": ["e2e4", "e7e5"],
-  "last_player": "DANYALAQEEL",
+  "moves": [
+    "e2e4",
+    "e7e5",
+    "a2a3"
+  ],
+  "last_player": "usmanriazz",
   "scores": {
     "muhammadabdulwasay100-dotcom": 6,
     "DANYALAQEEL": 5,
-    "usmanriazz": 3,
+    "usmanriazz": 4,
     "SaabK": 3,
     "danyalaqeel1234": 1
   },
-  "last_issue": 20,
-  "last_batch": {}
+  "last_issue": 22,
+  "last_batch": {
+    "21": "White",
+    "22": "duplicate"
+  }
 }
